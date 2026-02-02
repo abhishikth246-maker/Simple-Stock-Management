@@ -6,7 +6,7 @@ load_dotenv()
 
 
 def get_bool_env(var_name):
-    return var_name.lower() in ("true", "1", "yes", "on")
+    return var_name in ("true", "1", "yes", "on")
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
